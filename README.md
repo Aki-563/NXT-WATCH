@@ -2,6 +2,14 @@
 
 **Nxt Watch** is a React-based video streaming application built to simulate a platform like YouTube. It features distinct video categories, robust theme management (Light/Dark modes), and user-specific features like saving videos and tracking liked content.
 
+## 🚀 Live Demo
+🔗 **[Launch Nxt Watch App](https://akil5watch.ccbp.tech/login)**
+
+### 🔐 Demo Credentials
+* **Username:** `henry`
+* **Password:** `henry_the_developer`
+
+---
 ## 🚀 Features
 
 * **Authentication & Security**: 
